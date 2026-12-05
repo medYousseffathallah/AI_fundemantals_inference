@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-05T16:23:13+00:00",
+  "matrix_shape": [
+    4096,
+    4096
+  ],
+  "block_size": 32,
+  "part_a_numpy": [
+    {
+      "format": "FP32",
+      "bits_per_weight": 32.0,
+      "size_mb": 64.0,
+      "rel_l2_error_pct": 0.0,
+      "mae_pct": 0.0,
+      "compression_vs_fp32": 1.0
+    },
+    {
+      "format": "FP16",
+      "bits_per_weight": 16.0,
+      "size_mb": 32.0,
+      "rel_l2_error_pct": 0.0208,
+      "mae_pct": 0.0176,
+      "compression_vs_fp32": 2.0
+    },
+    {
+      "format": "INT8 (symmetric)",
+      "bits_per_weight": 8.0,
+      "size_mb": 16.0,
+      "rel_l2_error_pct": 1.2165,
+      "mae_pct": 1.3206,
+      "compression_vs_fp32": 4.0
+    },
+    {
+      "format": "INT4 (1 global scale)",
+      "bits_per_weight": 4.0,
+      "size_mb": 8.0,
+      "rel_l2_error_pct": 22.0702,
+      "mae_pct": 23.9579,
+      "compression_vs_fp32": 8.0
+    },
+    {
+      "format": "INT4 (block 32, GGUF-style)",
+      "bits_per_weight": 4.5,
+      "size_mb": 9.0,
+      "rel_l2_error_pct": 9.7015,
+      "mae_pct": 10.1812,
+      "compression_vs_fp32": 7.11
+    }
+  ],
+  "part_b_torch_dynamic_int8": {
+    "batch_size": 16,
+    "torch_threads": 2,
+    "fp32_size_mb": 96.04,
+    "int8_size_mb": 24.04,
+    "size_reduction": 3.99,
+    "fp32_latency_ms": 12.715,
+    "int8_latency_ms": 0.927,
+    "speedup": 13.72,
+    "mean_relative_output_diff_pct": 2.4055
+  }
+}

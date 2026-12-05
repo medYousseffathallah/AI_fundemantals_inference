@@ -1,0 +1,470 @@
+{
+  "run_at": "2026-12-05T16:11:21+00:00",
+  "num_ctx": 8192,
+  "models": {
+    "llama3.2:1b": {
+      "model": "llama3.2:1b",
+      "metadata": {
+        "name": "llama3.2:1b",
+        "installed": true,
+        "size_bytes": 1321098329,
+        "size_gb": 1.321,
+        "parameter_size": "1.2B",
+        "quantization_level": "Q8_0",
+        "family": "llama",
+        "format": "gguf",
+        "context_length": 131072,
+        "digest": "baf6a787fdff"
+      },
+      "architecture": {
+        "architecture": "llama",
+        "parameter_count": 1235814432,
+        "layers": 16,
+        "attention_heads": 32,
+        "kv_heads": 8,
+        "head_dim": 64,
+        "kv_cache_fp16_bytes_per_token": 32768
+      },
+      "placement": {
+        "size_bytes": 1732708925,
+        "size_vram_bytes": 1732708925,
+        "size_gb": 1.733,
+        "size_vram_gb": 1.733,
+        "gpu_pct": 100.0,
+        "cpu_pct": 0.0,
+        "processor": "100% GPU",
+        "context_length": 8192
+      },
+      "cold_load_s": 3.926,
+      "options": {
+        "num_predict": 160,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 8192
+      },
+      "standard_prompt_words": 135,
+      "iterations": [
+        {
+          "load_duration_s": 0.0036,
+          "ttft_s": 0.0415,
+          "ttft_incl_load_s": 0.0451,
+          "prompt_eval_count": 230,
+          "prompt_tok_s": 5545.51,
+          "eval_count": 160,
+          "gen_tok_s": 133.71,
+          "tpot_ms": 7.48,
+          "total_duration_s": 1.2498,
+          "wall_s": 1.2523,
+          "iteration": 1,
+          "response_preview": "Here's a concise assessment of the alert in exactly three bullet points:\n\n* The main money-laundering red flags include:\n  + Unusual and large transactions (USD 612,000) from 14 unrelated individuals in three countries within 10 days, exceeding typical customer onboarding thresholds.\n  + Frequent transfers to crypto-asset exchanges and a shell company registered in a FATF grey-listed jurisdiction,"
+        },
+        {
+          "load_duration_s": 0.0036,
+          "ttft_s": 0.0381,
+          "ttft_incl_load_s": 0.0418,
+          "prompt_eval_count": 232,
+          "prompt_tok_s": 6083.65,
+          "eval_count": 160,
+          "gen_tok_s": 133.61,
+          "tpot_ms": 7.48,
+          "total_duration_s": 1.2496,
+          "wall_s": 1.2514,
+          "iteration": 2,
+          "response_preview": "Here is a concise assessment of the alert in exactly three bullet points:\n\n* The main money-laundering red flags include:\n  + Unusual and large transactions (USD 612,000) from 14 unrelated individuals in three countries within 10 days, exceeding typical customer onboarding thresholds.\n  + Frequent transfers to crypto-asset exchanges and a shell company registered in a FATF grey-listed jurisdiction"
+        }
+      ],
+      "summary": {
+        "ttft_s": 0.04,
+        "prompt_tok_s": 5814.58,
+        "gen_tok_s": 133.66,
+        "tpot_ms": 7.48,
+        "prompt_eval_count": 231.0,
+        "eval_count": 160.0,
+        "load_duration_s": 0.004
+      },
+      "bandwidth_check": {
+        "bandwidth_gbs": 256.0,
+        "basis": "RX 7600S GDDR6 (100% GPU)",
+        "weights_gb": 1.321,
+        "theoretical_max_tok_s": 193.8,
+        "efficiency_pct": 69.0,
+        "effective_bandwidth_gbs": 176.6
+      }
+    },
+    "qwen2.5:3b-instruct-q4_K_M": {
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "metadata": {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "installed": true,
+        "size_bytes": 1929912432,
+        "size_gb": 1.93,
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "family": "qwen2",
+        "format": "gguf",
+        "context_length": 32768,
+        "digest": "357c53fb659c"
+      },
+      "architecture": {
+        "architecture": "qwen2",
+        "parameter_count": 3085938688,
+        "layers": 36,
+        "attention_heads": 16,
+        "kv_heads": 2,
+        "head_dim": 128,
+        "kv_cache_fp16_bytes_per_token": 36864
+      },
+      "placement": {
+        "size_bytes": 2411577999,
+        "size_vram_bytes": 2411577999,
+        "size_gb": 2.412,
+        "size_vram_gb": 2.412,
+        "gpu_pct": 100.0,
+        "cpu_pct": 0.0,
+        "processor": "100% GPU",
+        "context_length": 8192
+      },
+      "cold_load_s": 4.3518,
+      "options": {
+        "num_predict": 160,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 8192
+      },
+      "standard_prompt_words": 135,
+      "iterations": [
+        {
+          "load_duration_s": 0.0039,
+          "ttft_s": 0.2324,
+          "ttft_incl_load_s": 0.2364,
+          "prompt_eval_count": 254,
+          "prompt_tok_s": 1092.79,
+          "eval_count": 125,
+          "gen_tok_s": 88.59,
+          "tpot_ms": 11.29,
+          "total_duration_s": 1.6573,
+          "wall_s": 1.6706,
+          "iteration": 1,
+          "response_preview": "- **Main Money-Laundering Red Flags:**\n  - Large and rapid transfers to crypto-asset exchanges and a shell company in a FATF grey-listed jurisdiction.\n  - Lack of supporting documentation for the transactions.\n  - Shared registered address with multiple companies, potentially masking the true ownership and purpose of the business.\n\n- **Risk Level:**\n  - High risk, as the transactions exhibit clear"
+        },
+        {
+          "load_duration_s": 0.0038,
+          "ttft_s": 0.1151,
+          "ttft_incl_load_s": 0.1189,
+          "prompt_eval_count": 256,
+          "prompt_tok_s": 2224.69,
+          "eval_count": 124,
+          "gen_tok_s": 90.27,
+          "tpot_ms": 11.08,
+          "total_duration_s": 1.5055,
+          "wall_s": 1.5275,
+          "iteration": 2,
+          "response_preview": "- **Main Money-Laundering Red Flags:**\n  - Large and rapid transfers to crypto-asset exchanges and a shell company in a FATF grey-listed jurisdiction.\n  - Lack of supporting documentation for the transactions.\n  - Shared registered address with multiple companies, potentially masking the true ownership and purpose of the business.\n\n- **Risk Level:**\n  - High risk, as the transactions exhibit clear"
+        }
+      ],
+      "summary": {
+        "ttft_s": 0.174,
+        "prompt_tok_s": 1658.74,
+        "gen_tok_s": 89.43,
+        "tpot_ms": 11.185,
+        "prompt_eval_count": 255.0,
+        "eval_count": 124.5,
+        "load_duration_s": 0.004
+      },
+      "bandwidth_check": {
+        "bandwidth_gbs": 256.0,
+        "basis": "RX 7600S GDDR6 (100% GPU)",
+        "weights_gb": 1.93,
+        "theoretical_max_tok_s": 132.6,
+        "efficiency_pct": 67.4,
+        "effective_bandwidth_gbs": 172.6
+      },
+      "long_prompt": {
+        "load_duration_s": 0.0043,
+        "ttft_s": 1.0795,
+        "ttft_incl_load_s": 1.0838,
+        "prompt_eval_count": 2372,
+        "prompt_tok_s": 2197.37,
+        "eval_count": 160,
+        "gen_tok_s": 87.51,
+        "tpot_ms": 11.43,
+        "total_duration_s": 2.9382,
+        "wall_s": 2.9577,
+        "prompt_words": 1713,
+        "ttft_ratio_vs_standard": 6.2,
+        "response_preview": "### Risk Summary\n\n#### (a) The Three Most Material Risks for a Noteholder\n\n1. **Credit Risk**: The Bank's loan book has seen a significant increase in non-performing loans (NPLs) and Stage 2 exposures under IFRS 9, which could lead to higher default rates if macroeconomic conditions deteriorate. The Bank's expected credit loss models are based on forward-looking scenarios with weights of 50% baseline, 30% downside, and 20% upside. A downturn in these scenarios could result in higher losses than anticipated.\n\n2. **Interest Rate and Margin Risk**: The Bank's net interest income is heavily relian"
+      }
+    },
+    "qwen2.5:3b-instruct-q8_0": {
+      "model": "qwen2.5:3b-instruct-q8_0",
+      "metadata": {
+        "name": "qwen2.5:3b-instruct-q8_0",
+        "installed": true,
+        "size_bytes": 3285485678,
+        "size_gb": 3.285,
+        "parameter_size": "3.1B",
+        "quantization_level": "Q8_0",
+        "family": "qwen2",
+        "format": "gguf",
+        "context_length": 32768,
+        "digest": "cd6aa8b25d7a"
+      },
+      "architecture": {
+        "architecture": "qwen2",
+        "parameter_count": 3085938688,
+        "layers": 36,
+        "attention_heads": 16,
+        "kv_heads": 2,
+        "head_dim": 128,
+        "kv_cache_fp16_bytes_per_token": 36864
+      },
+      "placement": {
+        "size_bytes": 3767156080,
+        "size_vram_bytes": 3767156080,
+        "size_gb": 3.767,
+        "size_vram_gb": 3.767,
+        "gpu_pct": 100.0,
+        "cpu_pct": 0.0,
+        "processor": "100% GPU",
+        "context_length": 8192
+      },
+      "cold_load_s": 6.638,
+      "options": {
+        "num_predict": 160,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 8192
+      },
+      "standard_prompt_words": 135,
+      "iterations": [
+        {
+          "load_duration_s": 0.0044,
+          "ttft_s": 0.1123,
+          "ttft_incl_load_s": 0.1167,
+          "prompt_eval_count": 256,
+          "prompt_tok_s": 2279.87,
+          "eval_count": 98,
+          "gen_tok_s": 59.43,
+          "tpot_ms": 16.83,
+          "total_duration_s": 1.7767,
+          "wall_s": 1.7792,
+          "iteration": 1,
+          "response_preview": "- **Main Money-Laundering Red Flags:**\n  - Large volume of incoming wires from unrelated individuals.\n  - Rapid transfer of funds to crypto-asset exchanges and shell companies.\n  - Lack of supporting documentation for transactions.\n\n- **Risk Level:**\n  - High risk due to the suspicious pattern of transactions and the involvement of multiple jurisdictions.\n\n- **Next Investigative Step:**\n  - Conduc"
+        },
+        {
+          "load_duration_s": 0.0037,
+          "ttft_s": 0.1064,
+          "ttft_incl_load_s": 0.1102,
+          "prompt_eval_count": 256,
+          "prompt_tok_s": 2405.59,
+          "eval_count": 114,
+          "gen_tok_s": 58.73,
+          "tpot_ms": 17.03,
+          "total_duration_s": 2.0646,
+          "wall_s": 2.0671,
+          "iteration": 2,
+          "response_preview": "- **Main Money-Laundering Red Flags:**\n  - Large volume of incoming wires from unrelated individuals.\n  - Rapid transfer of funds to crypto-asset exchanges and a shell company in a FATF grey-listed jurisdiction.\n  - Lack of supporting documentation for the transactions.\n\n- **Risk Level:**\n  - High risk due to the suspicious pattern of transactions and the involvement of a young individual with no "
+        }
+      ],
+      "summary": {
+        "ttft_s": 0.109,
+        "prompt_tok_s": 2342.73,
+        "gen_tok_s": 59.08,
+        "tpot_ms": 16.93,
+        "prompt_eval_count": 256.0,
+        "eval_count": 106.0,
+        "load_duration_s": 0.004
+      },
+      "bandwidth_check": {
+        "bandwidth_gbs": 256.0,
+        "basis": "RX 7600S GDDR6 (100% GPU)",
+        "weights_gb": 3.285,
+        "theoretical_max_tok_s": 77.9,
+        "efficiency_pct": 75.8,
+        "effective_bandwidth_gbs": 194.1
+      }
+    },
+    "martain7r/finance-llama-8b:q4_k_m": {
+      "model": "martain7r/finance-llama-8b:q4_k_m",
+      "metadata": {
+        "name": "martain7r/finance-llama-8b:q4_k_m",
+        "installed": true,
+        "size_bytes": 4920736646,
+        "size_gb": 4.921,
+        "parameter_size": "8.0B",
+        "quantization_level": "Q4_K_M",
+        "family": "llama",
+        "format": "gguf",
+        "context_length": 131072,
+        "digest": "25fabdc1e7a3"
+      },
+      "architecture": {
+        "architecture": "llama",
+        "parameter_count": 8030261312,
+        "layers": 32,
+        "attention_heads": 32,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "kv_cache_fp16_bytes_per_token": 131072
+      },
+      "placement": {
+        "size_bytes": 5821169663,
+        "size_vram_bytes": 5821169663,
+        "size_gb": 5.821,
+        "size_vram_gb": 5.821,
+        "gpu_pct": 100.0,
+        "cpu_pct": 0.0,
+        "processor": "100% GPU",
+        "context_length": 8192
+      },
+      "cold_load_s": 8.4116,
+      "options": {
+        "num_predict": 160,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 8192
+      },
+      "standard_prompt_words": 135,
+      "iterations": [
+        {
+          "load_duration_s": 0.0043,
+          "ttft_s": 0.2817,
+          "ttft_incl_load_s": 0.286,
+          "prompt_eval_count": 518,
+          "prompt_tok_s": 1838.69,
+          "eval_count": 116,
+          "gen_tok_s": 43.86,
+          "tpot_ms": 22.8,
+          "total_duration_s": 2.9344,
+          "wall_s": 2.9605,
+          "iteration": 1,
+          "response_preview": " **Main Money-Laundering Red Flags:** \n1. Unusual volume of incoming wires from unrelated individuals\n2. Rapid movement of funds to crypto-asset exchanges and shell company in high-risk jurisdiction\n3. Lack of invoices for large transactions\n\n**Risk Level:** High - multiple red flags indicate potential money laundering, especially given the lack of trade history and shared address with other compa"
+        },
+        {
+          "load_duration_s": 0.0039,
+          "ttft_s": 0.2694,
+          "ttft_incl_load_s": 0.2733,
+          "prompt_eval_count": 519,
+          "prompt_tok_s": 1926.73,
+          "eval_count": 107,
+          "gen_tok_s": 43.92,
+          "tpot_ms": 22.77,
+          "total_duration_s": 2.7363,
+          "wall_s": 2.7532,
+          "iteration": 2,
+          "response_preview": " **Main Money-Laundering Red Flags:** \n1. Unusual volume of incoming wires from unrelated individuals\n2. Rapid movement of funds to crypto-asset exchanges and shell company in high-risk jurisdiction\n3. Lack of invoices for large transactions\n\n**Risk Level:** High - multiple red flags indicate sophisticated money laundering scheme likely underway.\n\n**Next Investigative Step:** Conduct enhanced due "
+        }
+      ],
+      "summary": {
+        "ttft_s": 0.276,
+        "prompt_tok_s": 1882.71,
+        "gen_tok_s": 43.89,
+        "tpot_ms": 22.785,
+        "prompt_eval_count": 518.5,
+        "eval_count": 111.5,
+        "load_duration_s": 0.004
+      },
+      "bandwidth_check": {
+        "bandwidth_gbs": 256.0,
+        "basis": "RX 7600S GDDR6 (100% GPU)",
+        "weights_gb": 4.921,
+        "theoretical_max_tok_s": 52.0,
+        "efficiency_pct": 84.4,
+        "effective_bandwidth_gbs": 216.0
+      },
+      "long_prompt": {
+        "load_duration_s": 0.0042,
+        "ttft_s": 2.5083,
+        "ttft_incl_load_s": 2.5125,
+        "prompt_eval_count": 2591,
+        "prompt_tok_s": 1032.98,
+        "eval_count": 121,
+        "gen_tok_s": 41.88,
+        "tpot_ms": 23.88,
+        "total_duration_s": 5.4121,
+        "wall_s": 5.4398,
+        "prompt_words": 1713,
+        "ttft_ratio_vs_standard": 9.09,
+        "response_preview": " The three most material risks for a noteholder are credit risk, interest rate risk and financial crime compliance risk.\nThe key capital and liquidity figures quoted are the CET1 ratio of 14.2%, the Tier 1 ratio of 15.9% and the total capital ratio of 18.7%.\nThere is no specific mention of financial-crime compliance concerns in the prospectus extract provided, but given the Bank's high-volume digital business model and its exposure to money laundering, terrorist financing and sanctions evasion risks, it would be prudent for investors to consider these as potential material risks.\n\n"
+      }
+    }
+  },
+  "table": [
+    {
+      "model": "llama3.2:1b",
+      "parameter_size": "1.2B",
+      "quantization_level": "Q8_0",
+      "size_gb": 1.321,
+      "context_length": 131072,
+      "processor": "100% GPU",
+      "gpu_pct": 100.0,
+      "cold_load_s": 3.926,
+      "ttft_s": 0.04,
+      "prompt_tok_s": 5814.58,
+      "gen_tok_s": 133.66,
+      "tpot_ms": 7.48,
+      "theoretical_max_tok_s": 193.8,
+      "bandwidth_efficiency_pct": 69.0,
+      "long_prompt_tokens": null,
+      "long_prompt_ttft_s": null,
+      "long_prompt_prefill_tok_s": null
+    },
+    {
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "size_gb": 1.93,
+      "context_length": 32768,
+      "processor": "100% GPU",
+      "gpu_pct": 100.0,
+      "cold_load_s": 4.3518,
+      "ttft_s": 0.174,
+      "prompt_tok_s": 1658.74,
+      "gen_tok_s": 89.43,
+      "tpot_ms": 11.185,
+      "theoretical_max_tok_s": 132.6,
+      "bandwidth_efficiency_pct": 67.4,
+      "long_prompt_tokens": 2372,
+      "long_prompt_ttft_s": 1.0795,
+      "long_prompt_prefill_tok_s": 2197.37
+    },
+    {
+      "model": "qwen2.5:3b-instruct-q8_0",
+      "parameter_size": "3.1B",
+      "quantization_level": "Q8_0",
+      "size_gb": 3.285,
+      "context_length": 32768,
+      "processor": "100% GPU",
+      "gpu_pct": 100.0,
+      "cold_load_s": 6.638,
+      "ttft_s": 0.109,
+      "prompt_tok_s": 2342.73,
+      "gen_tok_s": 59.08,
+      "tpot_ms": 16.93,
+      "theoretical_max_tok_s": 77.9,
+      "bandwidth_efficiency_pct": 75.8,
+      "long_prompt_tokens": null,
+      "long_prompt_ttft_s": null,
+      "long_prompt_prefill_tok_s": null
+    },
+    {
+      "model": "martain7r/finance-llama-8b:q4_k_m",
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M",
+      "size_gb": 4.921,
+      "context_length": 131072,
+      "processor": "100% GPU",
+      "gpu_pct": 100.0,
+      "cold_load_s": 8.4116,
+      "ttft_s": 0.276,
+      "prompt_tok_s": 1882.71,
+      "gen_tok_s": 43.89,
+      "tpot_ms": 22.785,
+      "theoretical_max_tok_s": 52.0,
+      "bandwidth_efficiency_pct": 84.4,
+      "long_prompt_tokens": 2591,
+      "long_prompt_ttft_s": 2.5083,
+      "long_prompt_prefill_tok_s": 1032.98
+    }
+  ]
+}

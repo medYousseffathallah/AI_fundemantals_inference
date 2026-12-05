@@ -1,0 +1,12 @@
+torch
+numpy
+matplotlib
+pandas
+scipy
+requests
+jupyter
+nbformat
+nbconvert
+ipykernel
+python-pptx
+pillow

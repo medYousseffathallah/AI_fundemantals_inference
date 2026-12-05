@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+presentation/_qa_pngs/
+.DS_Store
+Thumbs.db
+.ruff_cache/

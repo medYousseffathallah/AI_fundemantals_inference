@@ -1,0 +1,93 @@
+{
+  "run_at": "2026-12-05T16:13:38+00:00",
+  "samples": [
+    {
+      "mode": "triage",
+      "model": "fintech-analyst",
+      "input": "Customer onboarded 3 weeks ago as a freelance designer (expected turnover EUR 3,000/month). In 5 days the account received 17 SEPA instant transfers of EUR 450-990 from unrelated individuals, total EUR 12,940; 95% was forwarded within 2 hours to a crypto-asset exchange. Login IPs rotate between 3 countries.",
+      "response": "{\n  \"risk_level\": \"HIGH_RISK\",\n  \"red_flags\": [\n    \"structuring\",\n    \"rapid movement of funds\",\n    \"high-risk jurisdictions\"\n  ],\n  \"justification\": \"17 SEPA transfers from unrelated individuals, total EUR 12,940; 95% was forwarded within 2 hours to a crypto-asset exchange. Login IPs rotate between 3 countries.\",\n  \"next_step\": \"Contact the customer for an explanation and freeze the account until further notice.\"\n}",
+      "parsed_json": {
+        "risk_level": "HIGH_RISK",
+        "red_flags": [
+          "structuring",
+          "rapid movement of funds",
+          "high-risk jurisdictions"
+        ],
+        "justification": "17 SEPA transfers from unrelated individuals, total EUR 12,940; 95% was forwarded within 2 hours to a crypto-asset exchange. Login IPs rotate between 3 countries.",
+        "next_step": "Contact the customer for an explanation and freeze the account until further notice."
+      },
+      "json_valid": true,
+      "telemetry": {
+        "load_duration_s": 8.4205,
+        "ttft_s": 0.6474,
+        "ttft_incl_load_s": 9.0679,
+        "prompt_eval_count": 466,
+        "prompt_tok_s": 719.8,
+        "eval_count": 103,
+        "gen_tok_s": 43.42,
+        "tpot_ms": 23.03,
+        "total_duration_s": 11.4537,
+        "wall_s": 11.4742,
+        "processor": "100% GPU",
+        "assumed_power_w": 65.0,
+        "inference_s": 3.02,
+        "energy_j_est": 196.3
+      }
+    },
+    {
+      "mode": "qa",
+      "model": "fintech-analyst",
+      "input": "Under PSD2, when is strong customer authentication required for an online card payment, and name two exemptions a bank may apply.",
+      "response": "Strong Customer Authentication (SCA) is required for all electronic payments above €30. However, the following are exempted from SCA:\n- Card payments under €30\n- Payments made by merchants with a registered merchant ID\n- Payments made using a card that has been blocked or restricted by the issuer\n- Payments made using a card that has been reported as lost or stolen\n- Payments made using a card that is not yet activated\n- Payments made using a card that is not yet verified\n- Payments made using a card that is not yet registered with the bank\n- Payments made using a card that is not yet enrolled in the SCA program\n- Payments made using a card that has been reported as inactive or dormant\n- Payments made using a card that has been reported as expired or invalid\n- Payments made using a card that has been reported as fraudulent or suspicious\n- Payments made using a card that has been reported as unauthorized or unverified\n- Payments made using a card that has been reported as not in use or inactive\n- Payments made using a card that has been reported as not being used for more than 6 months\n- Payments made using a card that has been reported as not being used for more than 12 months\n- Payments made using a card that has been reported as not being used for more than 24 months\n- Payments made using a card that has been reported as not being used for more than 36 months\n- Payments made using a",
+      "parsed_json": null,
+      "json_valid": null,
+      "telemetry": {
+        "load_duration_s": 0.0041,
+        "ttft_s": 0.0833,
+        "ttft_incl_load_s": 0.0874,
+        "prompt_eval_count": 374,
+        "prompt_tok_s": 4489.63,
+        "eval_count": 300,
+        "gen_tok_s": 43.73,
+        "tpot_ms": 22.87,
+        "total_duration_s": 6.9514,
+        "wall_s": 6.9816,
+        "processor": "100% GPU",
+        "assumed_power_w": 65.0,
+        "inference_s": 6.944,
+        "energy_j_est": 451.4
+      }
+    },
+    {
+      "mode": "extract",
+      "model": "fintech-analyst",
+      "input": "Hi, this is Daniel Okafor. My card ending 9031 was charged GBP 1,249.00 by 'SkyHigh Travel' on 3 February 2025 for a flight that was cancelled, and I never got a refund. I want to dispute this charge.",
+      "response": "{\n  \"customer_name\": \"Daniel Okafor\",\n  \"amount\": 1249,\n  \"currency\": \"GBP\",\n  \"merchant\": \"SkyHigh Travel\",\n  \"transaction_date\": \"2025-02-03\",\n  \"card_last4\": \"9031\"\n}",
+      "parsed_json": {
+        "customer_name": "Daniel Okafor",
+        "amount": 1249,
+        "currency": "GBP",
+        "merchant": "SkyHigh Travel",
+        "transaction_date": "2025-02-03",
+        "card_last4": "9031"
+      },
+      "json_valid": true,
+      "telemetry": {
+        "load_duration_s": 0.0038,
+        "ttft_s": 0.1729,
+        "ttft_incl_load_s": 0.1767,
+        "prompt_eval_count": 444,
+        "prompt_tok_s": 2567.23,
+        "eval_count": 61,
+        "gen_tok_s": 43.73,
+        "tpot_ms": 22.87,
+        "total_duration_s": 1.6035,
+        "wall_s": 1.6204,
+        "processor": "100% GPU",
+        "assumed_power_w": 65.0,
+        "inference_s": 1.568,
+        "energy_j_est": 101.9
+      }
+    }
+  ]
+}

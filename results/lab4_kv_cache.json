@@ -1,0 +1,315 @@
+{
+  "run_at": "2026-12-05T16:23:17+00:00",
+  "d_model": 512,
+  "part_a_speed": [
+    {
+      "prompt_tokens": 200,
+      "new_tokens": 50,
+      "no_cache_s": 0.0495,
+      "cache_s": 0.0068,
+      "speedup": 7.26,
+      "allclose": true,
+      "max_abs_diff": 1.6653345369377348e-16
+    },
+    {
+      "prompt_tokens": 200,
+      "new_tokens": 200,
+      "no_cache_s": 0.2633,
+      "cache_s": 0.0262,
+      "speedup": 10.04,
+      "allclose": true,
+      "max_abs_diff": 1.6653345369377348e-16
+    },
+    {
+      "prompt_tokens": 200,
+      "new_tokens": 400,
+      "no_cache_s": 0.6959,
+      "cache_s": 0.0559,
+      "speedup": 12.45,
+      "allclose": true,
+      "max_abs_diff": 1.6653345369377348e-16
+    }
+  ],
+  "part_b_memory": {
+    "Llama-3.1-8B / Finance-Llama-8B": {
+      "layers": 32,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "ollama_tag": "martain7r/finance-llama-8b:q4_k_m",
+      "nominal_weights_gb": 4.9,
+      "weights_gb": 4.921,
+      "weights_source": "ollama /api/tags",
+      "quantization_level": "Q4_K_M",
+      "kv_bytes_per_token": 131072,
+      "kv_kib_per_token": 128.0,
+      "free_vram_gib_after_weights": 3.42,
+      "max_users_on_8gib": {
+        "4096": 6,
+        "8192": 3,
+        "32768": 0,
+        "131072": 0
+      },
+      "grid": [
+        {
+          "context": 4096,
+          "users": 1,
+          "kv_gib": 0.5,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 4096,
+          "users": 10,
+          "kv_gib": 5.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 4096,
+          "users": 100,
+          "kv_gib": 50.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 8192,
+          "users": 1,
+          "kv_gib": 1.0,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 8192,
+          "users": 10,
+          "kv_gib": 10.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 8192,
+          "users": 100,
+          "kv_gib": 100.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 1,
+          "kv_gib": 4.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 10,
+          "kv_gib": 40.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 100,
+          "kv_gib": 400.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 1,
+          "kv_gib": 16.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 10,
+          "kv_gib": 160.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 100,
+          "kv_gib": 1600.0,
+          "fits_8gib_with_weights": false
+        }
+      ]
+    },
+    "Qwen-2.5-3B": {
+      "layers": 36,
+      "kv_heads": 2,
+      "head_dim": 128,
+      "ollama_tag": "qwen2.5:3b-instruct-q4_K_M",
+      "nominal_weights_gb": 1.93,
+      "weights_gb": 1.93,
+      "weights_source": "ollama /api/tags",
+      "quantization_level": "Q4_K_M",
+      "kv_bytes_per_token": 36864,
+      "kv_kib_per_token": 36.0,
+      "free_vram_gib_after_weights": 6.2,
+      "max_users_on_8gib": {
+        "4096": 44,
+        "8192": 22,
+        "32768": 5,
+        "131072": 1
+      },
+      "grid": [
+        {
+          "context": 4096,
+          "users": 1,
+          "kv_gib": 0.141,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 4096,
+          "users": 10,
+          "kv_gib": 1.406,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 4096,
+          "users": 100,
+          "kv_gib": 14.062,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 8192,
+          "users": 1,
+          "kv_gib": 0.281,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 8192,
+          "users": 10,
+          "kv_gib": 2.812,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 8192,
+          "users": 100,
+          "kv_gib": 28.125,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 1,
+          "kv_gib": 1.125,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 32768,
+          "users": 10,
+          "kv_gib": 11.25,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 100,
+          "kv_gib": 112.5,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 1,
+          "kv_gib": 4.5,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 131072,
+          "users": 10,
+          "kv_gib": 45.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 100,
+          "kv_gib": 450.0,
+          "fits_8gib_with_weights": false
+        }
+      ]
+    },
+    "Llama-3.2-1B": {
+      "layers": 16,
+      "kv_heads": 8,
+      "head_dim": 64,
+      "ollama_tag": "llama3.2:1b",
+      "nominal_weights_gb": 1.32,
+      "weights_gb": 1.321,
+      "weights_source": "ollama /api/tags",
+      "quantization_level": "Q8_0",
+      "kv_bytes_per_token": 32768,
+      "kv_kib_per_token": 32.0,
+      "free_vram_gib_after_weights": 6.77,
+      "max_users_on_8gib": {
+        "4096": 54,
+        "8192": 27,
+        "32768": 6,
+        "131072": 1
+      },
+      "grid": [
+        {
+          "context": 4096,
+          "users": 1,
+          "kv_gib": 0.125,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 4096,
+          "users": 10,
+          "kv_gib": 1.25,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 4096,
+          "users": 100,
+          "kv_gib": 12.5,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 8192,
+          "users": 1,
+          "kv_gib": 0.25,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 8192,
+          "users": 10,
+          "kv_gib": 2.5,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 8192,
+          "users": 100,
+          "kv_gib": 25.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 1,
+          "kv_gib": 1.0,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 32768,
+          "users": 10,
+          "kv_gib": 10.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 32768,
+          "users": 100,
+          "kv_gib": 100.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 1,
+          "kv_gib": 4.0,
+          "fits_8gib_with_weights": true
+        },
+        {
+          "context": 131072,
+          "users": 10,
+          "kv_gib": 40.0,
+          "fits_8gib_with_weights": false
+        },
+        {
+          "context": 131072,
+          "users": 100,
+          "kv_gib": 400.0,
+          "fits_8gib_with_weights": false
+        }
+      ]
+    }
+  },
+  "vram_gib": 8.0
+}

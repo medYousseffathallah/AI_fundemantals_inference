@@ -1,0 +1,36 @@
+{
+  "collected_at": "2026-12-05T16:21:58+00:00",
+  "os": "Windows 10 (10.0.26300)",
+  "python": "3.11.0",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.4.4",
+  "matplotlib": "3.10.3",
+  "logical_cpus": 16,
+  "cpu": "AMD Ryzen 9 7940HS w/ Radeon 780M Graphics",
+  "cpu_cores": 8,
+  "cpu_threads": 16,
+  "ram_gb": 15.22,
+  "ram_modules": 2,
+  "ram_type": "DDR5-4800",
+  "ram_bandwidth_gbs_theoretical": 76.8,
+  "gpus": [
+    {
+      "name": "AMD Radeon RX 7600S",
+      "driver": "32.0.13031.3015"
+    },
+    {
+      "name": "AMD Radeon 780M Graphics",
+      "driver": "32.0.13031.3015"
+    }
+  ],
+  "discrete_gpu": {
+    "name": "AMD Radeon RX 7600S",
+    "vram_gib": 8.0,
+    "memory": "GDDR6 128-bit @ 16 Gbps",
+    "bandwidth_gbs_theoretical": 256.0,
+    "rocm_target": "gfx1102",
+    "source": "AMD datasheet (bandwidth); presence verified via CIM above"
+  },
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_version": "0.40.19"
+}
